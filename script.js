@@ -16,8 +16,8 @@ const CLAIMED_LIST_URL = "data/sample-claimed.csv";
 const map = L.map("map").setView([30, -40], 2);
 
 // The background map: a light, muted style so the pins stand out
-L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
-  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+const CARTO_KEY = "cb1_5h9a_1_e5990562e872a3e16dfb9f70";
+L.tileLayer(`https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}{r}.png?key=${CARTO_KEY}`, {  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
   maxZoom: 19,
 }).addTo(map);
 
