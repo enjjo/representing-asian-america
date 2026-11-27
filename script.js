@@ -7,7 +7,7 @@ const ENTRY_FILES = [
 
 // The published CSV link of your live claimed-works list (see README).
 // Set it to "" to list only the works in ENTRY_FILES.
-const CLAIMED_LIST_URL = "data/sample-claimed.csv";
+const CLAIMED_LIST_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRXf0b9dL_6H1vhf3AMMRMX2i4I37VFSEQq-40a2FraE7OOzpg5Tfju3BxjQRPojYY4c-8eaL_FFeGI/pub?gid=0&single=true&output=csv";
 
 
 // ===== Map =====
