@@ -1,6 +1,4 @@
-// ===== Settings: the only lines you normally need to change =====
-
-// Approved entries saved in this repo. Add one file per semester.
+// Approved entries saved in this repo. I'll be adding one file per semester.
 const ENTRY_FILES = [
   "data/2026-fall.csv",
 ];
@@ -36,7 +34,7 @@ map.addLayer(pins);
 const pinIcon = L.divIcon({ className: "pin", iconSize: [14, 14] });
 
 
-// ===== Page elements we fill in =====
+// ===== Page elements =====
 const panel = document.getElementById("panel");
 const list = document.getElementById("list");
 const genreFilter = document.getElementById("genre-filter");
