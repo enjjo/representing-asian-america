@@ -2,7 +2,7 @@
 
 // Approved entries saved in this repo. Add one file per semester.
 const ENTRY_FILES = [
-  "data/sample-entries.csv",
+  "2026-fall.csv",
 ];
 
 // The published CSV link of your live claimed-works list (see README).
