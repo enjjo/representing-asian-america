@@ -139,8 +139,9 @@ function buildList(shown, genre) {
       li.appendChild(button);
     } else {
       li.className = "pending";
+      li.title = "Awaiting review";  // shows on hover
       li.textContent = `${item.title} — ${item.author} `;
-      addText(li, "em", "awaiting review");
+      addText(li, "span", "Awaiting review", "dot");
     }
     list.appendChild(li);
   });

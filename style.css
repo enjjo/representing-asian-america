@@ -135,7 +135,19 @@ select {
 #list button:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 0.18em; }
 #list .author { color: var(--muted); }
 .pending { color: var(--muted); }
-.pending em { font-size: 0.9rem; }
+/* Small accent dot after a title that is claimed but not yet on the map.
+   The words "Awaiting review" stay in the page for screen readers but are hidden. */
+.dot {
+  display: inline-block;
+  width: 0.45em;
+  height: 0.45em;
+  margin-left: 0.3em;
+  border-radius: 50%;
+  background: var(--accent);
+  vertical-align: middle;
+  overflow: hidden;
+  text-indent: -999em;
+}
 
 /* ---------- Footer ---------- */
 footer p {
